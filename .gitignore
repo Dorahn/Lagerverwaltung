@@ -1,0 +1,13 @@
+# .gitignore for Lagerverwaltung
+
+# Node Modules
+node_modules/
+
+# Log files
+*.log
+
+# Build directories
+/build
+
+# Environment variables
+.env
